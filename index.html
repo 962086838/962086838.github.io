@@ -37,7 +37,7 @@
                     data-en="How large language models are trained · Xinhua livestream ↗">新华网直播《大模型是怎样炼成的》 ↗</a>
                 <p
                     data-en="On the second of three nights, I discussed MoE, sparse attention and multi-stream residual connections on Chinese AI accelerators.">
-                    在连续三晚直播的第二场，我分享了国产算力上的模型架构与算子实践，从 Dense 到 MoE、长上下文稀疏注意力，以及从 mHC 到 cmHC 的演进。</p>
+                    在连续三晚直播的第二场，我分享了国产算力上的模型架构与算子实践，从 Dense 到 MoE、长上下文稀疏注意力，以及从 mHC 到 cmHC 的演进。感谢实验室提供机会。</p>
             </div>
         </article>
         <article><time>2026.11</time>
@@ -56,7 +56,10 @@
                     Geometric Contraction ↗</a>
                 <p><b>Haowei He</b>, Ziwen Zhao, Chenshuo Pan, Gang Lin, Zhihao Yang, Chao Wang, Xinzhang Liu, Kaidong
                     Yu, Han Gao, Dongfang Li, Menglin Yang, Shuangyong Song, Yongxiang Li · arXiv</p>
-                <p class="summary" data-en="Residual streams exchange little information if they mix too weakly and lose their distinct features if they mix too strongly. cmHC uses geometric contraction to balance the two without adding parameters. On Ascend 910C, the fused cmHC Pre operator achieved up to 3.82× speedup in the forward pass and 2.00× in the backward pass over its mHC counterpart.">多条残差流混合不足时难以交换信息，混合过度时又会趋同。cmHC 通过几何收缩控制混合程度，无需引入新参数。在昇腾 910C 上，cmHC 的融合 Pre 算子相较于 mHC 同类算子，前向加速最高达 3.82 倍，反向加速最高达 2.00 倍。</p>
+                <p class="summary"
+                    data-en="Residual streams exchange little information if they mix too weakly and lose their distinct features if they mix too strongly. cmHC uses geometric contraction to balance the two without adding parameters. On Ascend 910C, the fused cmHC Pre operator achieved up to 3.82× speedup in the forward pass and 2.00× in the backward pass over its mHC counterpart.">
+                    多条残差流混合不足时难以交换信息，混合过度时又会趋同。cmHC 通过几何收缩控制混合程度，无需引入新参数。在昇腾 910C 上，cmHC 的融合 Pre 算子相较于 mHC 同类算子，前向加速最高达
+                    3.82 倍，反向加速最高达 2.00 倍。</p>
             </div>
         </article>
         <article><time>2026</time>
@@ -85,7 +88,9 @@
                         Zhongqiu Li, Zhu Yuan, Zhuoru Jiang, Zhuoyi Wei, Zijia Guo, Zilu Huang, Zhipeng Guo, Zirui Li,
                         Zihan Wang</p>
                 </details>
-                <p class="summary" data-en="This report describes how we designed Xing 4 and its training system together on Ascend hardware. It covers distributed pretraining of a 285-billion-parameter model and post-training for reasoning and agent tasks.">这份报告介绍了星辰 4 如何在昇腾平台上协同设计模型架构与训练系统，涵盖 2850 亿参数模型的分布式预训练，以及面向推理和智能体任务的后训练。</p>
+                <p class="summary"
+                    data-en="This report describes how we designed Xing 4 and its training system together on Ascend hardware. It covers distributed pretraining of a 285-billion-parameter model and post-training for reasoning and agent tasks.">
+                    这份报告介绍了星辰 4 如何在昇腾平台上协同设计模型架构与训练系统，涵盖 2850 亿参数模型的分布式预训练，以及面向推理和智能体任务的后训练。</p>
             </div>
         </article>
         <article><time>2026</time>
@@ -93,7 +98,9 @@
                     Retrieval-Augmented Generation for Stable Multi-Passage LoRA Injection ↗</a>
                 <p>Jinchang Zhu, Jindong Li, Yi Ding, Nie Xiaojian, Rong Fu, Shuangyong Song, <b>Haowei He</b>, Menglin
                     Yang · EMNLP</p>
-                <p class="summary" data-en="Retrieved passages can contradict one another. FCPRAG uses a lightweight controller to weight each passage’s LoRA adapter and scale back their influence when retrieval signals are uncertain.">检索到的多段材料可能相互矛盾。FCPRAG 用轻量控制器为每段材料对应的 LoRA 适配器分配权重，在检索结果不确定时降低融合强度。</p>
+                <p class="summary"
+                    data-en="Retrieved passages can contradict one another. FCPRAG uses a lightweight controller to weight each passage’s LoRA adapter and scale back their influence when retrieval signals are uncertain.">
+                    检索到的多段材料可能相互矛盾。FCPRAG 用轻量控制器为每段材料对应的 LoRA 适配器分配权重，在检索结果不确定时降低融合强度。</p>
             </div>
         </article>
         <article><time>2026</time>
@@ -101,7 +108,10 @@
                     incorporating medical knowledge for insulin titration in diabetes ↗</a>
                 <p><b>Haowei He</b>, Zhen Ying, Biao Li, Yujuan Fan, Ping Wang, Jiaping Lu, Liming Wu, Hexu Zhao,
                     Yanying Guo, Guangyu Wang, Yang Yuan, Ying Chen, Xiaoying Li · Communications Medicine</p>
-                <p class="summary" data-en="We examine how clinical factors interact to shape a model’s insulin dose predictions. Physicians help refine the explanations by incorporating clinical constraints into the model. I see this cycle of review and revision as a human version of recursive self-improvement (RSI).">我们分析多个临床因素如何共同影响模型对胰岛素剂量的预测，并让医生参与迭代修正，使模型给出的解释更符合临床知识。在我看来，这种由医生反复评估、修正模型的过程，可以看作人类版的递归自我改进（RSI）。</p>
+                <p class="summary"
+                    data-en="We examine how clinical factors interact to shape a model’s insulin dose predictions. Physicians help refine the explanations by incorporating clinical constraints into the model. I see this cycle of review and revision as a human version of recursive self-improvement (RSI).">
+                    我们分析多个临床因素如何共同影响模型对胰岛素剂量的预测，并让医生参与迭代修正，使模型给出的解释更符合临床知识。在我看来，这种由医生反复评估、修正模型的过程，可以看作人类版的递归自我改进（RSI）。
+                </p>
             </div>
         </article>
         <article><time>2025</time>
@@ -118,7 +128,9 @@
                         Zhang, Yanlei Xue, Zhu Yuan, Teng Su, Xin Jiang, Shuangyong Song, Yongxiang Li, Xuelong Li
                     </p>
                 </details>
-                <p class="summary" data-en="This report describes how we trained mixture-of-experts models ranging from 105 billion to over a trillion parameters on Ascend clusters. It covers numerical checks across platforms, long-sequence scheduling and communication in expert parallelism.">这份报告介绍了如何在昇腾集群上训练千亿至万亿参数规模的混合专家模型，重点讨论跨平台数值精度验证、长序列调度和专家间通信优化。</p>
+                <p class="summary"
+                    data-en="This report describes how we trained mixture-of-experts models ranging from 105 billion to over a trillion parameters on Ascend clusters. It covers numerical checks across platforms, long-sequence scheduling and communication in expert parallelism.">
+                    这份报告介绍了如何在昇腾集群上训练千亿至万亿参数规模的混合专家模型，重点讨论跨平台数值精度验证、长序列调度和专家间通信优化。</p>
             </div>
         </article>
         <article><time>2025</time>
@@ -126,7 +138,9 @@
                     Large Language Models ↗</a>
                 <p>Sishi Xiong, Dakai Wang, Yu Zhao, Jie Zhang, Changzai Pan, <b>Haowei He</b>, Xiangyu Li, Wenhan
                     Chang, Zhongjiang He, Shuangyong Song, Yongxiang Li · arXiv</p>
-                <p class="summary" data-en="TableReasoner identifies the fields relevant to a question before asking a language model to write code to compute the answer. This helps it handle large tables and ambiguous column names.">面对大表格和含义模糊的列名，TableReasoner 先筛选与问题相关的字段，再让语言模型编写程序计算答案。</p>
+                <p class="summary"
+                    data-en="TableReasoner identifies the fields relevant to a question before asking a language model to write code to compute the answer. This helps it handle large tables and ambiguous column names.">
+                    面对大表格和含义模糊的列名，TableReasoner 先筛选与问题相关的字段，再让语言模型编写程序计算答案。</p>
             </div>
         </article>
         <article><time>2023</time>
@@ -134,7 +148,9 @@
                     href="https://papers.neurips.cc/paper_files/paper/2023/hash/51484744337f4bf5fea0e4dd92ddab0b-Abstract-Conference.html">Trade-off
                     Between Efficiency and Consistency for Removal-based Explanations ↗</a>
                 <p>Yifan Zhang, <b>Haowei He</b>, Zhiquan Tan, Yang Yuan · NeurIPS</p>
-                <p class="summary" data-en="Methods such as SHAP and LIME estimate feature contributions by removing features. We prove that under our definitions, no such method can simultaneously satisfy interpretability, efficiency and consistency.">SHAP 和 LIME 等方法通过移除特征来估计其贡献。我们证明，在论文给出的定义下，这类方法无法同时满足可解释性、效率性和一致性。</p>
+                <p class="summary"
+                    data-en="Methods such as SHAP and LIME estimate feature contributions by removing features. We prove that under our definitions, no such method can simultaneously satisfy interpretability, efficiency and consistency.">
+                    SHAP 和 LIME 等方法通过移除特征来估计其贡献。我们证明，在论文给出的定义下，这类方法无法同时满足可解释性、效率性和一致性。</p>
             </div>
         </article>
         <article id="battery-nc"><time>2023</time>
@@ -142,14 +158,18 @@
                     battery via dynamical deep learning ↗</a>
                 <p>Jingzhao Zhang, Yanan Wang, Benben Jiang, <b>Haowei He</b>, Shaobo Huang, Chen Wang, Yang Zhang,
                     Xuebing Han, Dongxu Guo, Guannan He, Minggao Ouyang · Nature Communications</p>
-                <p class="summary" data-en="We use a dynamical autoencoder to detect battery faults from charging records. We evaluated detection performance and expected costs using over 690,000 charging segments from 347 electric vehicles.">我们用动态自编码器从充电记录中识别锂电池异常，并在 347 辆电动车的逾 69 万段充电数据上评估了检测效果和预期检修成本。</p>
+                <p class="summary"
+                    data-en="We use a dynamical autoencoder to detect battery faults from charging records. We evaluated detection performance and expected costs using over 690,000 charging segments from 347 electric vehicles.">
+                    我们用动态自编码器从充电记录中识别锂电池异常，并在 347 辆电动车的逾 69 万段充电数据上评估了检测效果和预期检修成本。</p>
             </div>
         </article>
         <article><time>2023</time>
             <div><a href="https://proceedings.mlr.press/v202/teng23a.html">Finding Generalization Measures by
                     Contrasting Signal and Noise ↗</a>
                 <p>Jiaye Teng, Bohang Zhang, Ruichen Li, <b>Haowei He</b>, Yequan Wang, Yan Tian, Yang Yuan · ICML</p>
-                <p class="summary" data-en="How much faster does a model learn true labels than random ones? REF Complexity uses this contrast to assess generalization without a separate validation set.">模型学会真实标签和记住随机标签的速度相差多少？我们用这种差异构建了 REF 复杂度，无需额外验证集就能评估模型的泛化能力。</p>
+                <p class="summary"
+                    data-en="How much faster does a model learn true labels than random ones? REF Complexity uses this contrast to assess generalization without a separate validation set.">
+                    模型学会真实标签和记住随机标签的速度相差多少？我们用这种差异构建了 REF 复杂度，无需额外验证集就能评估模型的泛化能力。</p>
             </div>
         </article>
         <article><time>2023</time>
@@ -157,28 +177,38 @@
                     Testing for Dynamical Systems ↗</a>
                 <p><b>Haowei He</b>, Jingzhao Zhang, Yanan Wang, Benben Jiang, Shaobo Huang, Chen Wang, Yang Zhang,
                     Xuebing Han, Dongxu Guo, Guannan He, Minggao Ouyang · OpenReview</p>
-                <p><a class="related" href="#battery-nc" data-en="Detailed methods for our Nature Communications paper on battery fault detection">对应《Nature Communications》锂电池故障检测论文的详细方法说明</a></p>
-                <p class="summary" data-en="We formulate time-series anomaly detection as a hypothesis test on a dynamical system. The resulting method, DyAD, keeps the problem dimension from growing linearly with the observation window.">我们将时间序列异常检测建模为动力系统上的假设检验，提出了 DyAD 方法，使问题的维度不再随观测时长线性增长。</p>
+                <p><a class="related" href="#battery-nc"
+                        data-en="Detailed methods for our Nature Communications paper on battery fault detection">对应《Nature
+                        Communications》锂电池故障检测论文的详细方法说明</a></p>
+                <p class="summary"
+                    data-en="We formulate time-series anomaly detection as a hypothesis test on a dynamical system. The resulting method, DyAD, keeps the problem dimension from growing linearly with the observation window.">
+                    我们将时间序列异常检测建模为动力系统上的假设检验，提出了 DyAD 方法，使问题的维度不再随观测时长线性增长。</p>
             </div>
         </article>
         <article><time>2022</time>
             <div><a href="https://arxiv.org/abs/2206.02345">Anomaly Detection with Test Time Augmentation and
                     Consistency Evaluation ↗</a>
                 <p><b>Haowei He</b>, Jiaye Teng, Yang Yuan · arXiv</p>
-                <p class="summary" data-en="Models tend to make more consistent predictions across augmented versions of familiar images. TTA-AD uses this consistency to detect out-of-distribution inputs without retraining.">模型对分布内图像及其增强版本的预测通常更一致。TTA-AD 利用这种一致性识别分布外样本，无需重新训练模型。</p>
+                <p class="summary"
+                    data-en="Models tend to make more consistent predictions across augmented versions of familiar images. TTA-AD uses this consistency to detect out-of-distribution inputs without retraining.">
+                    模型对分布内图像及其增强版本的预测通常更一致。TTA-AD 利用这种一致性识别分布外样本，无需重新训练模型。</p>
             </div>
         </article>
         <article><time>2022</time>
             <div><a href="https://proceedings.mlr.press/v151/teng22a.html">Can Pretext-Based Self-Supervised Learning Be
                     Boosted by Downstream Data? A Theoretical Analysis ↗</a>
                 <p>Jiaye Teng, Weiran Huang, <b>Haowei He</b> · AISTATS</p>
-                <p class="summary" data-en="Does using downstream data to select examples for self-supervised pretraining always help? Our analysis shows when this selection can actually hurt downstream performance.">用下游任务的数据筛选自监督预训练样本，一定能提升效果吗？我们的理论分析表明，这种筛选在某些条件下反而会降低下游任务的表现。</p>
+                <p class="summary"
+                    data-en="Does using downstream data to select examples for self-supervised pretraining always help? Our analysis shows when this selection can actually hurt downstream performance.">
+                    用下游任务的数据筛选自监督预训练样本，一定能提升效果吗？我们的理论分析表明，这种筛选在某些条件下反而会降低下游任务的表现。</p>
             </div>
         </article>
         <article><time>2019</time>
             <div><a href="https://arxiv.org/abs/1902.00744">Asymmetric Valleys: Beyond Sharp and Flat Local Minima ↗</a>
                 <p><b>Haowei He</b>, Gao Huang, Yang Yuan · NeurIPS Spotlight</p>
-                <p class="summary" data-en="Near a local minimum, the loss can rise sharply on one side and gradually on the other. We show that under certain assumptions, moving toward the flatter side can improve generalization.">在神经网络的损失谷底，沿同一方向往两侧移动，损失可能一边陡增、一边缓升。我们证明，在一定条件下，偏向平缓一侧的解比谷底的解泛化得更好。</p>
+                <p class="summary"
+                    data-en="Near a local minimum, the loss can rise sharply on one side and gradually on the other. We show that under certain assumptions, moving toward the flatter side can improve generalization.">
+                    在神经网络的损失谷底，沿同一方向往两侧移动，损失可能一边陡增、一边缓升。我们证明，在一定条件下，偏向平缓一侧的解比谷底的解泛化得更好。</p>
             </div>
         </article>
 
